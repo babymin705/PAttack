@@ -99,6 +99,9 @@ if ($guard->isBlocked($ip, $_POST['username'] ?? null)) {
 // ... check the password as usual, and keep writing the audit log row
 ```
 
+A complete login handler (block check, password check, logging) is in
+[examples/login_guard.php](examples/login_guard.php).
+
 Not PHP, or prefer SQL? The same check is:
 
 ```sql
